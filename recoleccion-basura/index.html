@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recolección de basura - Chofer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Recolección de Basura</h1>
+    <p>Rutas de hoy - Aplicación para chofer</p>
+  </header>
+
+  <main>
+    <!-- Info del chofer -->
+    <section id="infoChofer" class="info-chofer">
+      <!-- Se llena desde JS -->
+    </section>
+
+    <h2>Colonias asignadas</h2>
+
+    <!-- Lista de colonias -->
+    <section id="listaColonias">
+      <!-- Se generan las tarjetas desde JS -->
+    </section>
+  </main>
+
+  <!-- Botón fijo para incidencias -->
+  <button id="btnIncidencia">⚠️ Reportar incidencia</button>
+
+  <!-- Modal incidencias -->
+  <div class="modal-fondo" id="modalFondo">
+    <div class="modal">
+      <h3>Reportar incidencia</h3>
+      <p>Selecciona el tipo de problema:</p>
+      <div class="modal-opciones">
+        <button data-tipo="Falla mecánica"><span>Falla mecánica</span> (el camión no puede seguir)</button>
+        <button data-tipo="Bloqueo"><span>Bloqueo</span> (calle cerrada, manifestación, etc.)</button>
+        <button data-tipo="Accidente"><span>Accidente</span> en la ruta</button>
+        <button data-tipo="Calle inaccesible"><span>Calle inaccesible</span> por baches, inundación, etc.</button>
+      </div>
+      <div class="modal-botones">
+        <button class="btn-cerrar" id="btnCerrarModal">Cerrar</button>
+        <button class="btn-enviar" id="btnEnviarIncidencia">Enviar</button>
+      </div>
+      <div id="mensajeIncidencia" class="mensaje"></div>
+    </div>
+  </div>
+
+   <!-- Tu app principal -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
+
+

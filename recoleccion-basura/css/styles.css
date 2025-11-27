@@ -1,0 +1,208 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+header {
+  background: #1f2933;
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+header p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+main {
+  padding: 16px;
+  max-width: 650px;
+  margin: 0 auto 90px auto; /* espacio para el botón fijo */
+}
+
+/* Info chofer */
+.info-chofer {
+  background: white;
+  padding: 12px 14px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.info-chofer div {
+  margin-bottom: 4px;
+}
+
+.info-chofer strong {
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 12px 0;
+}
+
+/* Tarjeta colonia */
+.colonia-card {
+  background: white;
+  padding: 12px 14px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  margin-bottom: 12px;
+}
+
+.colonia-titulo {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.colonia-detalle {
+  font-size: 13px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.colonia-estado {
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #6b7280;
+}
+
+.colonia-botones {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-atendida,
+.btn-no-atendida {
+  flex: 1;
+  font-weight: 600;
+}
+
+.btn-atendida {
+  background: #16a34a;
+  color: white;
+}
+
+.btn-no-atendida {
+  background: #ef4444;
+  color: white;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Mensaje debajo de cada colonia */
+.mensaje {
+  font-size: 13px;
+  margin-top: 6px;
+  color: #16a34a;
+}
+
+/* Botón fijo de incidencias */
+#btnIncidencia {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  background: #f97316;
+  color: white;
+  font-weight: 600;
+  padding: 14px 20px;
+  border-radius: 999px;
+  font-size: 16px;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: calc(100% - 32px);
+  max-width: 500px;
+}
+
+/* Modal */
+.modal-fondo {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.modal {
+  background: white;
+  border-radius: 16px;
+  max-width: 400px;
+  width: 100%;
+  padding: 16px;
+}
+
+.modal h3 {
+  margin-top: 0;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.modal p {
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #4b5563;
+}
+
+.modal-opciones button {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  border-radius: 999px;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  font-size: 15px;
+  text-align: left;
+}
+
+.modal-opciones button span {
+  font-weight: 600;
+}
+
+.modal-botones {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+  gap: 8px;
+}
+
+.btn-cerrar {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.btn-enviar {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Panel Administrador - Recolección de Basura</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+
+<body>
+  <header class="header">
+    <h1>Panel del Administrador</h1>
+    <p>Gestión de rutas, operadores e incidencias</p>
+  </header>
+
+  <main class="container">
+
+    <!-- ASIGNACIÓN DE RUTAS -->
+    <section class="card">
+      <h2>Asignar Ruta del Día</h2>
+
+      <table class="tabla-asignacion">
+        <tr>
+          <td>Camión:</td>
+          <td>
+            <select id="selectCamion">
+              <option value="">Seleccione</option>
+              <option>Camión 01</option>
+              <option>Camión 02</option>
+              <option>Camión 03</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Chofer:</td>
+          <td>
+            <select id="selectChofer">
+              <option value="">Seleccione</option>
+              <option>Juan Pérez</option>
+              <option>Marco Aguilar</option>
+              <option>Luis Hernández</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ayudante:</td>
+          <td>
+            <select id="selectAyudante">
+              <option value="">Seleccione</option>
+              <option>Pedro Ruiz</option>
+              <option>Carlos Sánchez</option>
+              <option>Diego Martínez</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Colonias a cubrir:</td>
+          <td>
+            <select id="selectColonias" multiple size="6">
+              <option>Centro</option>
+              <option>Morelos</option>
+              <option>Independencia</option>
+              <option>Hidalgo</option>
+              <option>Banorte</option>
+              <option>San Manuel</option>
+              <option>Reforma</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+
+      <button class="btn" id="btnAsignarRuta">Asignar ruta al chofer</button>
+    </section>
+
+    <!-- PANEL DE AVISOS -->
+    <section class="card">
+      <h2>Enviar aviso al operador</h2>
+
+      <textarea id="mensajeAviso" placeholder="Escribe el aviso para el chofer..."></textarea>
+
+      <button class="btn-sec" id="btnEnviarAviso">Enviar aviso</button>
+    </section>
+
+    <!-- RESUMEN GENERAL -->
+    <section class="card">
+      <h2>Resumen de la operación</h2>
+      <div id="resumenDia"></div>
+    </section>
+
+    <!-- COLONIAS ASIGNADAS -->
+    <section class="card">
+      <h2>Colonias asignadas</h2>
+      <div id="listaColonias"></div>
+    </section>
+
+    <!-- INCIDENCIAS Y PDF -->
+    <section class="card">
+      <h2>Incidencias reportadas</h2>
+      <div id="listaIncidencias"></div>
+
+      <h3>PDF generado</h3>
+      <iframe id="visorPDF" style="width:100%; height:300px; border:1px solid #ccc;"></iframe>
+    </section>
+
+    <!-- BOTÓN DE REPORTE DIARIO -->
+    <section class="card">
+      <h2>Generar reporte diario</h2>
+      <button class="btn-excel" id="btnGenerarExcel">Generar archivo Excel</button>
+    </section>
+
+    <button id="btnFinalizarJornada" class="btn-danger">
+      Finalizar jornada
+    </button>
+
+  </main>
+
+  <script type="module" src="./js/admin.js"></script>
+</body>
+</html>
